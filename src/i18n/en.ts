@@ -277,14 +277,14 @@ export const en = {
     showShot: "Show screenshot",
     items: {
       kirich: {
-        subtitle: "Sewing studio website",
+        subtitle: "Men's ballroom sewing studio",
         description:
-          "Delivered an end-to-end business solution – design, frontend, backend and marketing. Built the product catalog and order management system, optimized the custom measurement intake workflow and implemented tailored logic for bespoke garments and individual client requests.",
+          "Built a production platform for the studio – design, frontend and backend. Shipped a multi-step bespoke tailoring flow: ST/LAT garments, a live studio calendar, online measurements and a 30% prepayment. Orders sync to Notion via API, the studio gets Telegram alerts, and the client receives an email plus a cabinet with live status.",
         highlights: [
-          "Product catalog with filtering",
-          "Custom bespoke order builder",
-          "Client & server-side validation",
-          "Unified shopping cart",
+          "Bespoke tailoring builder (ST / LAT)",
+          "Notion API: orders, calendar, live status",
+          "Telegram alerts for the studio + client email",
+          "Client cabinet and gift certificates",
         ],
         liveLabel: "Visit website",
       },

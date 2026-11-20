@@ -1,5 +1,6 @@
 import {
   siAngular,
+  siCloudinary,
   siDocker,
   siExpress,
   siFirefoxbrowser,
@@ -8,6 +9,7 @@ import {
   siJavascript,
   siNextdotjs,
   siNodedotjs,
+  siNotion,
   siPostgresql,
   siPython,
   siReact,
@@ -15,7 +17,9 @@ import {
   siSass,
   siSequelize,
   siTailwindcss,
+  siTelegram,
   siTypescript,
+  siVite,
   siZod,
 } from "simple-icons";
 import { cn } from "@/lib/cn";
@@ -41,6 +45,10 @@ const ICONS: Record<string, BrandIcon> = {
   angular: siAngular,
   chrome: siGooglechrome,
   firefox: siFirefoxbrowser,
+  vite: siVite,
+  notion: siNotion,
+  telegram: siTelegram,
+  cloudinary: siCloudinary,
 };
 
 /** Brand colours that vanish on a dark background get a light override. */
@@ -48,6 +56,7 @@ const COLOR_OVERRIDES: Record<string, string> = {
   "next.js": "#f4f4f5",
   express: "#f4f4f5",
   angular: "#dd0031",
+  notion: "#f4f4f5",
 };
 
 function lookup(name: string) {
