@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { SiteProvider } from "@/components/providers/site-provider";
 import { LocaleProvider } from "@/i18n/locale-provider";
 import { profile } from "@/data/profile";
@@ -42,6 +43,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <LocaleProvider>
           <SiteProvider>{children}</SiteProvider>
         </LocaleProvider>
+        <Analytics />
       </body>
     </html>
   );
